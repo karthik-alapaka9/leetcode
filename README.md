@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1354-construct-target-array-with-multiple-sums](https://github.com/karthik-alapaka9/leetcode/tree/master/1354-construct-target-array-with-multiple-sums) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/karthik-alapaka9/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/karthik-alapaka9/leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/karthik-alapaka9/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/karthik-alapaka9/leetcode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2784-check-if-array-is-good](https://github.com/karthik-alapaka9/leetcode/tree/master/2784-check-if-array-is-good) |
 | [2974-minimum-number-game](https://github.com/karthik-alapaka9/leetcode/tree/master/2974-minimum-number-game) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0179-largest-number) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/karthik-alapaka9/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Counting Sort
 |  |
 | ------- |
