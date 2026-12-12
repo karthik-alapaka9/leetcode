@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/karthik-alapaka9/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0179-largest-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0179-largest-number) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/karthik-alapaka9/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Counting Sort
