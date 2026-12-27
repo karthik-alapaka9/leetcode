@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0137-single-number-ii) |
 | [0164-maximum-gap](https://github.com/karthik-alapaka9/leetcode/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/karthik-alapaka9/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0137-single-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/karthik-alapaka9/leetcode/tree/master/0371-sum-of-two-integers) |
 ## Timsort
 |  |
