@@ -8,8 +8,8 @@ class Solution {
           }else{
               count=0;
           }
-          int max=count;
-          ans=Math.max(ans,max);
+        
+          ans=Math.max(ans,count);
         }
         return ans;
     }
