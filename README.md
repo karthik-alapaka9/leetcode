@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/karthik-alapaka9/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0179-largest-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0179-largest-number) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
+| [1446-consecutive-characters](https://github.com/karthik-alapaka9/leetcode/tree/master/1446-consecutive-characters) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/karthik-alapaka9/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Counting Sort
 |  |
