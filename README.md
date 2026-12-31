@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/karthik-alapaka9/leetcode/tree/master/0220-contains-duplicate-iii) |
 | [0228-summary-ranges](https://github.com/karthik-alapaka9/leetcode/tree/master/0228-summary-ranges) |
 | [0274-h-index](https://github.com/karthik-alapaka9/leetcode/tree/master/0274-h-index) |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0324-wiggle-sort-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0324-wiggle-sort-ii) |
 | [0368-largest-divisible-subset](https://github.com/karthik-alapaka9/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0406-queue-reconstruction-by-height](https://github.com/karthik-alapaka9/leetcode/tree/master/0406-queue-reconstruction-by-height) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/karthik-alapaka9/leetcode/tree/master/0475-heaters) |
 | [0522-longest-uncommon-subsequence-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0522-longest-uncommon-subsequence-ii) |
 | [0611-valid-triangle-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0611-valid-triangle-number) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0436-find-right-interval](https://github.com/karthik-alapaka9/leetcode/tree/master/0436-find-right-interval) |
 | [0475-heaters](https://github.com/karthik-alapaka9/leetcode/tree/master/0475-heaters) |
 | [0611-valid-triangle-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0611-valid-triangle-number) |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/karthik-alapaka9/leetcode/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -370,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/karthik-alapaka9/leetcode/tree/master/0137-single-number-ii) |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/karthik-alapaka9/leetcode/tree/master/0371-sum-of-two-integers) |
 ## Timsort
 |  |
@@ -383,4 +388,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/karthik-alapaka9/leetcode/tree/master/2389-longest-subsequence-with-limited-sum) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/karthik-alapaka9/leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
